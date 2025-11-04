@@ -1,14 +1,139 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width">
-    <title>repl.it</title>
-    <link href="style.css" rel="stylesheet" type="text/css" />
-  </head>
-  <body>
-    <script src="script.js">
+
+<body>
+<div id="root">
+<h2>The window.print() Method</h2>
+The print() method prints the contents of the current window.
+
+<p>Click the button to print the current page.</p>
+
+<button onclick="window.print()">Print this page</button>
+
+	<h2>Using innerHTML syntax</h2>
+  `document.getElementById('{ID of element}').innerHTML = '{content}';`
+	<h3>.getElementById()</h3>
+
+<h4>Add numbers</h4>
+
+5 + 6 = <p id="demo"></p>
+ <script>
+document.getElementById("demo").innerHTML = 5 + 6;
+</script>
+
+<div>
+      <p id="">
+      <!-- Render JS here -->
+      The Document method getElementById() returns an Element object representing the element whose id property matches the specified string.
+      <ul>
+        <li id="textColor">choose one to change me 
+<button onclick="changeColor('blue');">blue</button>
+
+<button onclick="changeColor('red');">red</button></li>
+      </ul>
+
+
+<h3>.length — Finding the length of the string</h3>
+ 
+  How many characters in "Hello World!" <button onclick="howManyChars()">Reveal</button><p id="thislong"> </p>
+
+
+<!-- Section Start -->
+<h3>.getElementById()</h3>
+
+<h4>Add numbers</h4>
+
+5 + 6 = <p id="demo"></p>
+ <script>
+document.getElementById("demo").innerHTML = 5 + 6;
+</script>
+
+<!-- Section End -->
+
+
+
+<!-- Section Start -->
+<h3>.getElementById()</h3>
+
+<h4>Add numbers</h4>
+
+5 + 6 = <p id="demo"></p>
+ <script>
+document.getElementById("demo").innerHTML = 5 + 6;
+</script>
+
+<!-- Section End -->
+
+<!-- Section Start -->
+<h3>.includes() — Determine if string contains substring
+</h3>
+
+<h4>use case: string matching, searchingn / parsing, unit tests </h4>
+const str = 'To be, or not to be, that is the question.'
+
+console.log(str.includes('To be'))        // true
+console.log(str.includes('question'))     // true
+console.log(str.includes('nonexistent'))  // false
+console.log(str.includes('To be', 1))     // false
+console.log(str.includes('TO BE'))        // false
+console.log(str.includes(''))             // true
+<br>
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/includes
+<p id="demo"></p>
+ <script>
+
+   const author = "Maya Angelou";
+   const userSearchTerm1 = 'Maya';
+   const userSearchTerm2= "Angelou"
+
+document.getElementById("demo").innerHTML = ;
+</script>
+
+<!-- Section End -->
+
+
+
+
+
+
+
+
+
+<div>
+
+<p id="demo"></p>
+
+
+
+<p>
+
+    
       
-    </script>
+<script>
+/* Using innerHTML
+document.getElementById(id)method. */
+
+function changeColor(newColor){
+  var elem = document.getElementById('textColor');
+  elem.style.color = newColor;
+}
+</script>
+
+<script>
+// .length 
+// 1. name the function 
+function howManyChars(){
+  // define vars 
+  // make declarations witin the scope {}
+var str = "Hello World!";
+var n = str.length;
+// assign location for function to execute
+document.getElementById("thislong").innerHTML = n;
+}
+
+
+let root = element.innerHTML;
+</script>
+</div>
   </body>
 </html>
